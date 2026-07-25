@@ -1,0 +1,8 @@
+.landing-page-studio/assets/source/
+.landing-page-studio/assets/generated/
+.landing-page-studio/assets/optimized/
+.landing-page-studio/evidence/
+.env
+.env.local
+*.env
+node_modules/
