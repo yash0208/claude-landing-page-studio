@@ -1,14 +1,29 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yash0208/claude-landing-page-studio/main/assets/banner.svg" alt="Claude Landing Page Studio" width="100%" />
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                                                                     │
+│        ██╗      █████╗ ███╗   ██╗██████╗ ██╗███╗   ██╗ ██████╗    │
+│        ██║     ██╔══██╗████╗  ██║██╔══██╗██║████╗  ██║██╔════╝    │
+│        ██║     ███████║██╔██╗ ██║██║  ██║██║██╔██╗ ██║██║  ███╗   │
+│        ██║     ██╔══██║██║╚██╗██║██║  ██║██║██║╚██╗██║██║   ██║   │
+│        ███████╗██║  ██║██║ ╚████║██████╔╝██║██║ ╚████║╚██████╔╝   │
+│        ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝ ╚═╝╚═╝  ╚═══╝ ╚═════╝   │
+│                                                                     │
+│              PAGE  ·  STUDIO  ·  for  Claude  Code                 │
+│                                                                     │
+└─────────────────────────────────────────────────────────────────────┘
+```
 
 # Claude Landing Page Studio
 
 **The Claude Code skill that builds landing pages like a senior CRO team — not a template generator.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg?style=flat-square)](LICENSE)
-[![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-orange?style=flat-square&logo=anthropic)](https://claude.ai/code)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-orange?style=flat-square)](https://claude.ai/code)
 [![Version](https://img.shields.io/badge/version-1.0.0-blue?style=flat-square)](package.json)
+[![Next.js](https://img.shields.io/badge/Next.js-ready-black?style=flat-square&logo=next.js)](https://nextjs.org)
+[![Astro](https://img.shields.io/badge/Astro-ready-orange?style=flat-square&logo=astro)](https://astro.build)
 
 [Install](#installation) · [Usage](#usage) · [How it works](#how-it-works) · [Modes](#modes) · [Visual Assets](#visual-assets)
 
